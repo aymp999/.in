@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-28T14:45:15.768905+05:30",
+  "generated_at": "2026-11-29T14:41:02.998355+05:30",
   "timezone": "Asia/Kolkata",
   "engine_version": "1.1-growth-draft",
-  "day_of_year": 332,
-  "zodiac_day": "Day32",
+  "day_of_year": 333,
+  "zodiac_day": "Day33",
   "zodiac_database": {
     "path": "data/all_zodiac_v1.json",
     "sign_count": 12,
@@ -41,10 +41,10 @@
   },
   "latest_youtube": {
     "status": "ok",
-    "title": "mahalakshmi arul Live Stream",
-    "video_id": "VDCGQ-WHzjs",
-    "published": "2026-11-27T14:36:48+00:00",
-    "url": "https://www.youtube.com/watch?v=VDCGQ-WHzjs"
+    "title": "#Astrology #Remedy #Horoscope #Mantram #Trending #Viralvideo #tamil",
+    "video_id": "FQIJsfy6YZ0",
+    "published": "2026-11-28T10:01:38+00:00",
+    "url": "https://www.youtube.com/watch?v=FQIJsfy6YZ0"
   },
   "next_phase": [
     "connect approved content-source feeds for global discovery",
