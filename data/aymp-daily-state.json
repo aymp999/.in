@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07T15:50:48.469633+05:30",
+  "generated_at": "2026-12-08T17:42:42.798248+05:30",
   "timezone": "Asia/Kolkata",
   "engine_version": "1.1-growth-draft",
-  "day_of_year": 341,
-  "zodiac_day": "Day41",
+  "day_of_year": 342,
+  "zodiac_day": "Day42",
   "zodiac_database": {
     "path": "data/all_zodiac_v1.json",
     "sign_count": 12,
@@ -41,10 +41,10 @@
   },
   "latest_youtube": {
     "status": "ok",
-    "title": "சுவையான ஆரோக்யமான பூண்டு சட்னி செய்வதெப்படி? #சுவை # #todaybest #பூண்டு #உணவு #சமையல்கலை #todaybest",
-    "video_id": "sQ11OlOnUI8",
-    "published": "2026-12-07T02:25:30+00:00",
-    "url": "https://www.youtube.com/watch?v=sQ11OlOnUI8"
+    "title": "What happened Bitcoin?#Bitcoin #global #exchange #Binance #trending #viral  # #todaywow  @everyone",
+    "video_id": "C74zd_2yfik",
+    "published": "2026-12-08T04:55:50+00:00",
+    "url": "https://www.youtube.com/watch?v=C74zd_2yfik"
   },
   "next_phase": [
     "connect approved content-source feeds for global discovery",
