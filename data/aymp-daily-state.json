@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T17:42:42.798248+05:30",
+  "generated_at": "2026-12-09T18:52:12.085654+05:30",
   "timezone": "Asia/Kolkata",
   "engine_version": "1.1-growth-draft",
-  "day_of_year": 342,
-  "zodiac_day": "Day42",
+  "day_of_year": 343,
+  "zodiac_day": "Day43",
   "zodiac_database": {
     "path": "data/all_zodiac_v1.json",
     "sign_count": 12,
@@ -41,10 +41,10 @@
   },
   "latest_youtube": {
     "status": "ok",
-    "title": "What happened Bitcoin?#Bitcoin #global #exchange #Binance #trending #viral  # #todaywow  @everyone",
-    "video_id": "C74zd_2yfik",
-    "published": "2026-12-08T04:55:50+00:00",
-    "url": "https://www.youtube.com/watch?v=C74zd_2yfik"
+    "title": "எதிரிகளை துவம்சம் செய்ய வேண்டுமா?#பகவதி #இன்றைய # #todaybest #ஜோதி",
+    "video_id": "9vjGjPRNoPA",
+    "published": "2026-12-08T15:36:23+00:00",
+    "url": "https://www.youtube.com/watch?v=9vjGjPRNoPA"
   },
   "next_phase": [
     "connect approved content-source feeds for global discovery",
