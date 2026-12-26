@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T13:38:54.812713+05:30",
+  "generated_at": "2026-12-26T13:10:20.360747+05:30",
   "timezone": "Asia/Kolkata",
   "engine_version": "1.1-growth-draft",
-  "day_of_year": 359,
-  "zodiac_day": "Day9",
+  "day_of_year": 360,
+  "zodiac_day": "Day10",
   "zodiac_database": {
     "path": "data/all_zodiac_v1.json",
     "sign_count": 12,
